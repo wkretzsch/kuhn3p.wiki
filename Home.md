@@ -16,7 +16,7 @@ This is the player constructor. It is called only once at the very beginning of 
 
 ## start_hand(position, card)
 
-This method is called once at the beginning of a hand.  It has two parameters: `position` and `card`.  `position` is an integer between 0 and 2 that defines the where in the bidding order the player lies.  `card` is an integer between 0 and 3 that represents the card that has been dealt to the player (0=Jack, 3=Ace).  Users may override this function to perform calculations that would be appropriate to be called at this point in the game.
+This method is called once at the beginning of a hand.  It has two parameters: `position` and `card`.  `position` is an integer between 0 and 2 that defines where in the bidding order the player lies.  `card` is an integer between 0 and 3 that represents the card that has been dealt to the player (0=Jack, 3=Ace).  Users may override this function to perform calculations that would be appropriate to be called at this point in the game.
 
 ## act(state, card)
 
