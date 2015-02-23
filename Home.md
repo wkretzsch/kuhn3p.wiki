@@ -26,3 +26,31 @@ This method is called during the bidding round. A return value of 0 or 1 is expe
 
 This method is called after the showdown. All information about the hand is passed to the player one last time before the next hand is dealt.
 
+# States explained
+
+The `state` variable holds the current betting state of the game as an integer that is greater than -1 and less than 25.  Values in the range [0, 11] indicate an internal state, and values in the range [12, 24] indicate a terminal betting sequence. 
+
+## Internal states
+
+I'll be coding betting choices that have been made in the past in the following way:
+
+    H = Check
+    C = Call
+    R = Raise
+    F = Fold
+    N = No choices so far
+
+State | Player | Betting sequence so far
+----- | ------ | -----------------------
+0 | 0 | N
+1 | 1 | H
+2 | 2 | HH
+3 | 0 | RC
+4 | 1 | HRC
+5 | 2 | HHRC
+6 | 3 | RF
+7 | 0 | HRF
+8 | 1 | HHRF
+9 | 2 | HHR
+10| 0 | R
+11| 1 | HR
