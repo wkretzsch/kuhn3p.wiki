@@ -45,12 +45,12 @@ State | Player | Betting sequence so far
 0 | 0 | N
 1 | 1 | H
 2 | 2 | HH
-3 | 0 | RC
-4 | 1 | HRC
-5 | 2 | HHRC
-6 | 3 | RF
-7 | 0 | HRF
-8 | 1 | HHRF
-9 | 2 | HHR
-10| 0 | R
-11| 1 | HR
+3 | 0 | HHR
+4 | 1 | R
+5 | 2 | HR
+6 | 0 | HRC
+7 | 1 | HHRC
+8 | 2 | RC 
+9 | 0 | HRF
+10| 1 | HHRF
+11| 2 | RF
