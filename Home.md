@@ -48,9 +48,9 @@ State | Player | Betting sequence so far
 3 | 0 | HHR
 4 | 1 | R
 5 | 2 | HR
-6 | 0 | HRC
-7 | 1 | HHRC
-8 | 2 | RC 
-9 | 0 | HRF
-10| 1 | HHRF
-11| 2 | RF
+6 | 0 | HRF
+7 | 1 | HHRF
+8 | 2 | RF
+9 | 0 | HRC
+10| 1 | HHRC
+11| 2 | RC 
