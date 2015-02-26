@@ -54,3 +54,23 @@ State | Player | Betting sequence so far
 9 | 0 | HRC
 10| 1 | HHRC
 11| 2 | RC 
+
+## Terminal States
+
+State | Player who raised | Complete betting sequence
+------|-------------------|--------------------------
+12 | NA | HHH
+13 | 0 | RFF
+14 | 1 | HRFF
+15 | 2 | HHRFF
+16 | 0 | RCF
+17 | 1 | HRCF
+18 | 2 | HHRCF
+19 | 0 | RFC
+20 | 1 | HRFC
+21 | 2 | HHRFC
+22 | 0 | RCC
+23 | 1 | HRCC
+24 | 2 | HHRCC
+
+The player who raised can be found with the function `betting.bettor(state)`, but only from terminal sequence states.
